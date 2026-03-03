@@ -1,0 +1,22 @@
+str="sitha"
+print(str)
+for i in str:
+  print(i,end='')
+str="babu"
+print(str)
+print(len(str))
+print(str[0])
+print(str[1])
+print(str[-2])
+str1="Arju"
+str2="Anju"
+str3=str1+str2
+print(str3)
+str4=str1-str2
+print(str4)
+str5=str1*str2
+print(str5)
+str6=str1*2
+print(str6)
+str7=str1/str2
+print(str7)
